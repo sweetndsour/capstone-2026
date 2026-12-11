@@ -4,12 +4,23 @@
 
 손등 화상 환자가 집에서도 손가락 굽힘·폄 운동을 반복할 수 있도록, 서보모터가 줄을 감았다 풀어 손가락을 굽히고 펴 주는 착용형 손 재활 보조기와 버튼 하나로 조작하는 제어 펌웨어를 개발했습니다.
 
+> **2026년 2학기 AI·SW 캡스톤디자인 경진대회 금상** (2026.12.11, 한림대학교 AI·SW중심대학사업단)
+
 | 교과목 | 팀 | 팀원 | 지도교수 | 기간 |
 | :---: | :---: | :---: | :---: | :---: |
 | 소프트웨어캡스톤디자인 (2026-2, 연구형) | 새콤달콤 | 강태우, 김한결, 정수아 | 최가영 교수님 | 2026.09 ~ 2026.11 |
 
 <img width="60%" alt="최종 결과물 (옆에서 본 모습)" src="https://github.com/user-attachments/assets/629e5f40-ab56-4ec9-a9ab-33cbf0f9c7de" />
 <img width="27.8%" alt="최종 결과물 (위에서 본 모습)" src="https://github.com/user-attachments/assets/42ae543c-fd10-4b14-9660-a21ff76fffc3" />
+
+## Award
+
+2026년 2학기 AI·SW 캡스톤디자인 경진대회 본선에서 **금상**을 받았습니다. (2026.12.11, 한림대학교 AI·SW중심대학사업단 주최)
+
+<img width="69.7%" alt="금상 상장과 최종 결과물" src="https://github.com/user-attachments/assets/98d3173a-0246-4084-83a8-4c2b8c62ee0d" />
+<img width="19.3%" alt="경진대회 및 성과 전시회 포스터 전시" src="https://github.com/user-attachments/assets/90a34d65-c66f-4cfa-bc7c-3ebe97c955cf" />
+
+*금상 상장과 최종 결과물(좌), 경진대회 및 성과 전시회 포스터 전시(우)*
 
 ## Quick Links
 
