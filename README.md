@@ -105,6 +105,7 @@ capstone-2026/
 │   ├── servo_buttonfinal/servo_buttonfinal.ino  # 최종 펌웨어 (Arduino IDE)
 │   ├── src/main.cpp                 # 로드셀 힘 상한 버전 (PlatformIO, 참고용)
 │   └── platformio.ini
+├── hardware/3d_print/              # 3D 프린팅 부품 STL (손가락 판·손등판·손잡이·스풀 3개)
 ├── wokwi/                           # Wokwi 가상 회로 (sketch, diagram, libraries)
 └── images/                          # 보고서용 사진
 ```
